@@ -1,0 +1,25 @@
+Dec 19 21:14:02 web01 sshd[2101]: Failed password for root from 203.0.113.45 port 51221 ssh2
+Dec 19 21:14:06 web01 sshd[2103]: Failed password for root from 203.0.113.45 port 51224 ssh2
+Dec 19 21:14:11 web01 sshd[2105]: Failed password for root from 203.0.113.45 port 51231 ssh2
+Dec 19 21:14:19 web01 sshd[2107]: Failed password for root from 203.0.113.45 port 51240 ssh2
+Dec 19 21:14:25 web01 sshd[2109]: Failed password for root from 203.0.113.45 port 51244 ssh2
+Dec 19 21:14:33 web01 sshd[2111]: Failed password for root from 203.0.113.45 port 51251 ssh2
+Dec 19 21:15:00 web01 sshd[2120]: Failed password for admin from 198.51.100.23 port 40112 ssh2
+Dec 19 21:15:04 web01 sshd[2122]: Failed password for alice from 198.51.100.23 port 40118 ssh2
+Dec 19 21:15:09 web01 sshd[2124]: Failed password for bob from 198.51.100.23 port 40121 ssh2
+Dec 19 21:15:15 web01 sshd[2126]: Failed password for carol from 198.51.100.23 port 40127 ssh2
+Dec 19 21:15:20 web01 sshd[2128]: Failed password for dave from 198.51.100.23 port 40133 ssh2
+Dec 19 21:15:27 web01 sshd[2130]: Failed password for erin from 198.51.100.23 port 40139 ssh2
+Dec 19 21:15:35 web01 sshd[2132]: Failed password for ubuntu from 198.51.100.23 port 40144 ssh2
+Dec 19 21:15:42 web01 sshd[2134]: Failed password for oracle from 198.51.100.23 port 40150 ssh2
+Dec 19 21:16:02 web01 sshd[2140]: Failed password for invalid user test from 192.0.2.77 port 44701 ssh2
+Dec 19 21:16:14 web01 sshd[2142]: Failed password for invalid user guest from 192.0.2.77 port 44708 ssh2
+Dec 19 21:16:23 web01 sshd[2144]: Failed password for invalid user backup from 192.0.2.77 port 44712 ssh2
+Dec 19 21:16:35 web01 sshd[2146]: Invalid user postgres from 192.0.2.77 port 44819
+Dec 19 21:16:48 web01 sshd[2148]: Failed password for invalid user test1 from 192.0.2.77 port 44720 ssh2
+Dec 19 21:17:10 web01 sshd[2152]: Accepted password for root from 203.0.113.45 port 51422 ssh2
+Dec 19 21:18:20 web01 sshd[2160]: Accepted publickey for deploy from 192.0.2.10 port 51022 ssh2
+Dec 19 21:19:05 web01 sshd[2164]: Failed password for alice from 192.0.2.15 port 53100 ssh2
+Dec 19 21:19:12 web01 sshd[2166]: Accepted publickey for alice from 192.0.2.15 port 53110 ssh2
+Dec 19 21:22:47 web01 sshd[2170]: Connection closed by authenticating user root 203.0.113.99 port 55123 [preauth]
+Dec 19 21:25:40 web01 sshd[2178]: Accepted publickey for ci from 192.0.2.10 port 52200 ssh2
