@@ -179,7 +179,7 @@ class AuthDetectorTests(unittest.TestCase):
             auth_event(BASE + timedelta(seconds=i * 30), "ssh_invalid_user", "192.0.2.77", f"user{i}", line_no=i + 1)
             for i in range(5)
         ]
-        findings = by_rule(detect_audh(events))
+        findings = by_rule(detect_auth(events))
         self.assertEqual(set(findings), {"LH-AUTH-004"})
         finding = findings["LH-AUTH-004"]
         self.assertEqual(finding.severity, "medium")
