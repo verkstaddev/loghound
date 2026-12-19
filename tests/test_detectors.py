@@ -179,7 +179,7 @@ class AuthDetectorTests(unittest.TestCase):
             auth_event(BASE + timedelta(seconds=i * 30), "ssh_invalid_user", "192.0.2.77", f"user{i}", line_no=i + 1)
             for i in range(5)
         ]
-        findings = by_rule(detect_auth(events))
+        findings = by_rule(detect_audh(events))
         self.assertEqual(set(findings), {"LH-AUTH-004"})
         finding = findings["LH-AUTH-004"]
         self.assertEqual(finding.severity, "medium")
@@ -266,8 +266,7 @@ class WebDetectorTests(unittest.TestCase):
             "gobuster/3.6",
             "Mozilla/5.0 (compatible; Nmap Scripting Engine)",
         ]
-    
-    events = [
+        events = [
             web_event(BASE + timedelta(seconds=i), "198.51.100.23", "/", ua=agent, status=404, line_no=i + 1)
             for i, agent in enumerate(agents)
         ]
@@ -312,7 +311,7 @@ class WebDetectorTests(unittest.TestCase):
         def burst(count, spread_minutes=2):
             return [
                 web_event(
-                    BASE + timedelta(seconds=i + (spread_minutes * 60 / max(count - 1, 1))),
+                    BASE + timedelta(seconds=i * (spread_minutes * 60 / max(count - 1, 1))),
                     "198.51.100.23",
                     f"/probe{i}",
                     status=404,
@@ -331,7 +330,7 @@ class WebDetectorTests(unittest.TestCase):
 
     def test_directory_enumeration_ignores_successes_and_slow_bursts(self):
         slow = [
-            web_event(BASE + timedelta(minutes=i + 2), "198.51.100.23", f"/p{i}", status=404, ua="curl/8.5.0", line_no=i + 1)
+            web_event(BASE + timedelta(minutes=i * 2), "198.51.100.23", f"/p{i}", status=404, ua="curl/8.5.0", line_no=i + 1)
             for i in range(15)
         ]
         # One 404 every 2 minutes never reaches 15 inside a 5-minute window.
